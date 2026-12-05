@@ -1,0 +1,5 @@
+versión: 2026-12-05
+lugares: 993500 en 1121 municipios
+por categoría: servicios 188395, restaurante 75700, educacion 63566, mercado 58023, ropa 53508, vehiculo 48840, tienda 48545, belleza 48210, salud 43942, hotel 43187, cafe 36861, bar 28853, ocio 28052, rapida 25877, transporte 23119, deporte 22180, gobierno 22102, iglesia 21734, hogar 18850, banco 16871, drogueria 16748, tecnologia 16734, ferreteria 16439, papeleria 13010, mascotas 10084, gasolina 4070
+registro: sin registro 704075, al_dia 142448, cancelado 100204, sin_renovar 46773
+más grandes: Medellín 327691 (9045 KB), Bogotá D.C. 160603 (7543 KB), Cali 42623 (2249 KB), Barranquilla 20467 (1043 KB), Bucaramanga 18578 (985 KB), Cartagena 15566 (767 KB), Cúcuta 15450 (744 KB), Villavicencio 12540 (655 KB)
